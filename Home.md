@@ -7,3 +7,5 @@ Welcome to the glo-wallet wiki! Here we aspire to document everything you may wa
 3. *Activate the Community* to help grow the Glo Dollar Movement by completing specific Call To Actions
 
 
+### Product features the Glo Wallet seeks to have
+The Glo Wallet its core wallet features are limited to purely the basics so that it is ideal for crypto newcomers. We have no ambitions to expand the wallet its feature set beyond the absolute must have requirements. We will only build additional features when they contribute to one of the purposes in the first section.
